@@ -44,7 +44,7 @@ services:
 
     #PacketStream Configuration
     psclient:
-        container_name: psclient
+        container_name: earning-machine_psclient_1
         image: packetstream/psclient:latest
         restart: always
         environment:
@@ -145,6 +145,7 @@ services:
 
 networks:
     default:
+        name: earning-yasin-network
         driver: bridge
         ipam:
             driver: default
