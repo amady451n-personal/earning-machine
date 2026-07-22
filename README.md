@@ -324,3 +324,8 @@ If you like this project, use the referral links provided on this README.md file
 Alternatively, consider donating.
 
 BTC: `bc1qpc022g22v36axp320nzdm962prnhue7jve05l8`
+
+
+fork form https://github.com/jf-m/earning-machine
+
+and modified
